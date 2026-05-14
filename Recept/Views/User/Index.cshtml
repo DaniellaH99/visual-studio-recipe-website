@@ -1,0 +1,27 @@
+﻿@model Recept.Models.UserLogin
+@{
+    ViewData["Title"] = "Index";
+}
+
+<body>
+    @using(Html.BeginForm())
+    {
+        <table>
+            <tr>
+                <td>Username</td>
+                <td>@Html.EditorFor(m=> m.UserName)</td>
+            </tr>
+            <tr>
+                <td>Password</td>
+                <td>@Html.PasswordFor(m=> m.PassWord)</td>
+            </tr>
+            <tr>
+                <td colspan="2"><input type="submit" value="Log in"/></td>
+            </tr>
+        </table>
+        <p>
+            @ViewBag.ErrorMessage
+        </p>
+    }
+</body>
+

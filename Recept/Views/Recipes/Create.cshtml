@@ -1,0 +1,38 @@
+﻿@model Recept.Models.recipe
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Create</title>
+</head>
+<body>
+    @using (Html.BeginForm())
+    {
+        <p>
+            Name: <br />
+            @Html.EditorFor(m => m.Name)
+        </p>
+        <p>
+            Ingredients: <br />
+            @Html.EditorFor(m => m.Ingredients)
+        </p>
+        <p>
+            Min: <br />
+            @Html.EditorFor(m => m.Min)
+        </p>
+        <p>
+            Servings: <br />
+            @Html.EditorFor(m => m.Servings)
+        </p>
+        <p>
+            <input type="submit" name="name" value="Add new recipe"/>
+        </p>
+
+    }
+</body>
+</html>

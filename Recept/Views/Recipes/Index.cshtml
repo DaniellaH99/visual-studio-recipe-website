@@ -1,0 +1,25 @@
+﻿@model List<Recept.Models.recipe>
+@{
+    ViewData["Title"] = "Index";
+}
+<head>
+    <link href="~/css/style.css" rel="stylesheet" />
+</head>
+
+<h1>All Recipes</h1>
+@Html.ActionLink("Add new recipe", "Create")
+<body>
+    <table border="1" style="font-size: large" align="center">
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@Html.DisplayFor(m => item.Name)</td>
+                <td>@Html.DisplayFor(m => item.Ingredients)</td>
+                <td>@Html.DisplayFor(m => item.Min)</td>
+                <td>@Html.DisplayFor(m => item.Servings)</td>
+            </tr>
+        }
+        </table>
+</body>
+    
+

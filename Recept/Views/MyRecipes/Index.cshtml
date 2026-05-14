@@ -1,0 +1,24 @@
+﻿
+@{
+    ViewData["Title"] = "Index";
+}
+<head>
+    <link href="~/css/style.css" rel="stylesheet" />
+</head>
+<h1>My Saved Recipes</h1>
+
+    <head>
+    <script src="https://code.jquery.com/jquery-3.5.0.js"></script>
+    </head>
+    <body>
+
+        <p>Chicken Pasta Salad</p>
+        <button>Remove</button>
+
+        <script>
+            $("button").click(function () {
+            $("p").remove();
+            });
+        </script>
+    </body>
+

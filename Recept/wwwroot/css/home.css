@@ -1,0 +1,24 @@
+﻿body 
+{
+
+}
+h1 
+{
+    font-style: italic;
+    font-weight: lighter;
+    text-align: center;
+}
+h2 
+{
+    text-align: center;
+    font-weight: lighter;
+    font-style: initial;
+    color: darkolivegreen;
+    font-size: 60px;
+}
+h3 
+{
+    font-weight: lighter;
+    font-style: initial;
+    font-size: 20px;
+}
